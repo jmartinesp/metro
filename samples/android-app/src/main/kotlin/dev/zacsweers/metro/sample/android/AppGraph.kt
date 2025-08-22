@@ -15,7 +15,7 @@ import dev.zacsweers.metro.Provides
 import kotlin.reflect.KClass
 
 @DependencyGraph(AppScope::class)
-interface AppGraph {
+interface AppGraph : NodeBindings {
 
   @Provides fun provideApplicationContext(application: Application): Context = application
 
